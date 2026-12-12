@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberdeep — the lantern maze</title>
+<meta name="description" content="Five procedurally carved depths. Find the ember keys, open the sealed gate, and keep your lantern lit while the wardens hunt.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='9' y='4' width='14' height='24' rx='3' fill='%233a2a18'/%3E%3Crect x='12' y='9' width='8' height='14' rx='2' fill='%23ffb454'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" aria-label="Emberdeep, a lantern maze game. Walk with WASD or the arrow keys, or click a corridor to path there. Find the ember keys, then reach the sealed gate."></canvas>
+  <p id="status" role="status" aria-live="polite"></p>
+  <p id="hint">WASD / arrows walk · click a corridor to path there · E blast a cracked wall · SPACE compass · P pause · M sound</p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
